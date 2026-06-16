@@ -1,0 +1,30 @@
+#include <iostream>
+#include <vector>
+using namespace std;
+
+int main() {
+    std::vector<std::string> names;
+    std::vector<std::string> age;
+   
+    std::string name;
+    int AGE;
+   
+    
+    cout << "What is your NAME" << endl;
+    std::cin >> name;
+    
+    cout << "What is your AGE" << endl;
+    std::cin >> AGE;
+   
+    
+    cout << endl <<"your data has been stored successfully" <<endl << endl;
+    
+    std::cout << "your NAME is--";
+    std::cout << name;
+    std::cout << endl;
+    
+    std::cout << "your Age is--";
+    std::cout << AGE;
+    
+    return 0;
+}
